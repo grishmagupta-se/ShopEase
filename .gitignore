@@ -1,0 +1,137 @@
+# ===========================
+# PHP & Composer
+# ===========================
+/vendor/
+composer.phar
+composer.lock
+
+# ===========================
+# Environment & Configuration
+# ===========================
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+.env.test
+
+# Database configuration (if you have separate config files)
+config/database.php
+config/local.php
+
+# ===========================
+# Logs & Cache
+# ===========================
+*.log
+/logs/
+/cache/
+/tmp/
+/temp/
+error_log
+access_log
+
+# ===========================
+# Database Files
+# ===========================
+*.sqlite
+*.sqlite3
+*.db
+*.sql.backup
+/database/backups/
+
+# ===========================
+# File Uploads & User Content
+# ===========================
+/uploads/
+/public/uploads/
+/assets/uploads/
+/storage/uploads/
+/files/
+/documents/
+identity_documents/
+
+# ===========================
+# IDE & Editor Files
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.buildpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ===========================
+# OS Generated Files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Node.js (if you add frontend build tools)
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ===========================
+# Build & Distribution
+# ===========================
+/build/
+/dist/
+/public/build/
+/public/dist/
+
+# ===========================
+# Security & Keys
+# ===========================
+*.pem
+*.key
+*.crt
+*.p12
+.htpasswd
+auth.json
+
+# ===========================
+# Testing
+# ===========================
+/tests/coverage/
+phpunit.xml
+.phpunit.result.cache
+/coverage/
+
+# ===========================
+# Backup Files
+# ===========================
+*.backup
+*.bak
+*.old
+*.orig
+
+# ===========================
+# Session Files
+# ===========================
+/sessions/
+/tmp/sessions/
+
+# ===========================
+# Email Templates (compiled)
+# ===========================
+/email/compiled/
+
+# ===========================
+# Specific to your project
+# ===========================
+# Add any project-specific files/folders here

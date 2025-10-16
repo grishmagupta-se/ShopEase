@@ -1,0 +1,210 @@
+:root {
+  --primary-pink: #ff3f6c;
+  --primary-pink-light: #ff80a0;
+  --subtitle-color: #6b6b6b;
+  --link-color: #ff3f6c;
+  --text-light: #ffffff;
+  --text-dark: #282c3f;
+  --background-light: #ffffff;
+  --background-grey-light: #f5f5f7;
+  --background-grey: #f9f9f9;
+  --background-grey-border: #eaeaec;
+  --text-grey: #535766;
+}
+
+/* General body and backgrounds */
+body {
+  background-color: var(--background-light);
+  color: var(--text-dark);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+/* Links */
+a {
+  color: var(--link-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-pink-light);
+}
+
+/* Subtitles and subtle text */
+.neon-subtitle {
+  color: var(--subtitle-color);
+  font-weight: 500;
+}
+
+.neon-link {
+  color: var(--link-color);
+}
+
+.neon-subtle {
+  color: var(--text-grey);
+}
+
+/* About page styles */
+.about-section {
+  background-color: var(--background-grey);
+  color: var(--text-dark);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.about-image {
+  background-color: var(--background-grey-light);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.about-image img {
+  filter: brightness(100%);
+  border-radius: 8px;
+}
+
+.mission-statement {
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.values-grid {
+  background-color: var(--background-grey);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.value-card {
+  background-color: var(--background-grey-light);
+  color: var(--text-dark);
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Account page styles */
+.account-sidebar {
+  background-color: var(--background-grey);
+  color: var(--text-dark);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.account-menu-item.active {
+  background-color: var(--primary-pink);
+  color: var(--text-light);
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-weight: 600;
+  box-shadow: 0 3px 8px rgba(255,63,108,0.4);
+  transition: background-color 0.3s ease;
+}
+
+.account-dashboard {
+  background-color: var(--background-grey);
+  color: var(--text-dark);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.account-info {
+  background-color: var(--background-grey-light);
+  color: var(--text-dark);
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.info-box {
+  background-color: var(--background-grey-light);
+  color: var(--text-dark);
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.account-actions {
+  background-color: var(--background-grey);
+  color: var(--text-dark);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Table styling */
+.table {
+  background-color: var(--background-grey);
+  color: var(--text-dark);
+  border-collapse: separate;
+  border-spacing: 0 12px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table th {
+  color: var(--text-grey);
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 12px 15px;
+  background-color: var(--background-grey-light);
+  border-bottom: none;
+}
+
+.table td {
+  color: var(--text-dark);
+  background-color: var(--background-light);
+  padding: 15px;
+  border-bottom: none;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  border-radius: 5px;
+  margin-bottom: 12px;
+}
+
+/* Badges with Myntra-like vibrant colors */
+.badge {
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 4px 10px;
+  text-transform: uppercase;
+  color: var(--text-light);
+}
+
+.badge-warning {
+  background-color: #f9a825;
+  color: var(--text-light);
+}
+
+.badge-info {
+  background-color: var(--primary-pink);
+  color: var(--text-light);
+}
+
+.badge-primary {
+  background-color: #007bff;
+  color: var(--text-light);
+}
+
+.badge-success {
+  background-color: #28a745;
+  color: var(--text-light);
+}
+
+.badge-danger {
+  background-color: #dc3545;
+  color: var(--text-light);
+}
+
+.badge-secondary {
+  background-color: #6c757d;
+  color: var(--text-light);
+}

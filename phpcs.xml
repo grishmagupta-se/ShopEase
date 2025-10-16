@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<ruleset name="ShoppingApp Coding Standard">
+    <description>Coding standard for ShoppingApp</description>
+
+    <!-- Scan these directories -->
+    <file>src</file>
+    <file>public</file>
+    
+    <!-- Exclude vendor directory -->
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+    
+    <!-- Use PSR-12 as the base -->
+    <rule ref="PSR12"/>
+    
+    <!-- Show progress -->
+    <arg value="p"/>
+    
+    <!-- Show sniff codes in all reports -->
+    <arg value="s"/>
+    
+    <!-- Use colors in output -->
+    <arg name="colors"/>
+    
+    <!-- Paths to check -->
+    <arg name="extensions" value="php"/>
+    
+    <!-- Allow long lines in certain cases -->
+    <rule ref="Generic.Files.LineLength">
+        <properties>
+            <property name="lineLimit" value="120"/>
+            <property name="absoluteLineLimit" value="0"/>
+        </properties>
+    </rule>
+</ruleset>

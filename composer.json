@@ -1,0 +1,20 @@
+{
+    "name": "sigma/shoppingapp",
+    "description": "A shopping application",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "phpmailer/phpmailer": "dev-master",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "require-dev": {
+        "squizlabs/php_codesniffer": "4.x-dev"
+    }
+}
